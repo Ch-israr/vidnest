@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <!-- seo:start -->
+  <title>VidNest — Good stories, streaming from the edge.</title>
+  <meta name="description" content="A hand-picked library of videos that load instantly and play anywhere. No account, no clutter — just press play.">
+  <link rel="canonical" href="https://vidnest.example/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="VidNest">
+  <meta property="og:title" content="VidNest — Good stories, streaming from the edge.">
+  <meta property="og:description" content="A hand-picked library of videos that load instantly and play anywhere. No account, no clutter — just press play.">
+  <meta property="og:url" content="https://vidnest.example/">
+  <meta property="og:image" content="https://vidnest.example/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="VidNest — Good stories, streaming from the edge.">
+  <meta name="twitter:description" content="A hand-picked library of videos that load instantly and play anywhere. No account, no clutter — just press play.">
+  <meta name="twitter:image" content="https://vidnest.example/og-default.png">
+  <!-- seo:end -->
+  <meta name="theme-color" content="#0a0a0b">
+  <meta name="application-name" content="VidNest">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="VidNest">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/icons/icon-192.png" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/auth.css">
+  <link rel="stylesheet" href="/css/feed.css">
+  <link rel="stylesheet" href="/css/watch.css">
+  <link rel="stylesheet" href="/css/upload.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Site announcement banner: painted from saved settings (dismissible per device). -->
+  <div id="announcement-bar"></div>
+
+  <div class="bg-decor" aria-hidden="true">
+    <div class="bg-glow bg-glow--one"></div>
+    <div class="bg-glow bg-glow--two"></div>
+    <div class="bg-grid"></div>
+    <div class="bg-noise"></div>
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" data-link data-brand-link aria-label="VidNest — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="20" height="20"><path d="M9 6.2v11.6a.7.7 0 0 0 1.1.6l8.6-5.8a.7.7 0 0 0 0-1.2L10.1 5.6A.7.7 0 0 0 9 6.2Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-word" data-brand-word>Vid<span class="brand-accent">Nest</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <a href="/" data-link data-nav="home">Home</a>
+        <a href="/?sort=popular" data-link data-nav="trending">Trending</a>
+      </nav>
+
+      <form class="header-search" id="header-search" role="search" autocomplete="off">
+        <span class="header-search__icon" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.6-3.6"/></svg>
+        </span>
+        <input id="search-input" name="q" type="search" placeholder="Search videos, creators, tags…" aria-label="Search videos" maxlength="80" enterkeyhint="search">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+      </form>
+
+      <div class="header-auth" id="header-auth">
+        <a class="header-auth__signin" href="/signin" data-link>Sign in</a>
+        <a class="btn btn-primary btn--sm header-auth__signup" href="/signup" data-link>Sign up</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="site-main" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="/" data-link data-brand-link aria-label="VidNest — home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18"><path d="M9 6.2v11.6a.7.7 0 0 0 1.1.6l8.6-5.8a.7.7 0 0 0 0-1.2L10.1 5.6A.7.7 0 0 0 9 6.2Z" fill="currentColor"/></svg>
+          </span>
+          <span class="brand-word" data-brand-word>Vid<span class="brand-accent">Nest</span></span>
+        </a>
+        <p data-footer-about>A hand-picked video library streaming straight from Cloudflare’s edge.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <a href="/" data-link>Browse library</a>
+        <a href="/?sort=popular" data-link>Trending now</a>
+        <a href="/?category=Film" data-link>Film &amp; stories</a>
+      </div>
+      <div class="footer-col">
+        <h3>Runs on</h3>
+        <span>Cloudflare Workers</span>
+        <span>Cloudflare D1</span>
+        <span>Cloudflare R2</span>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="footer-year">2026</span> <span data-site-name>VidNest</span></span>
+      <span class="footer-note" data-footer-note>No servers to babysit. Just videos.</span>
+    </div>
+  </footer>
+
+  <div id="toast-region" class="toast-region" aria-live="polite" aria-atomic="false"></div>
+
+  <noscript>
+    <div class="noscript">VidNest needs JavaScript enabled to browse and play videos.</div>
+  </noscript>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

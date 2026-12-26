@@ -1,0 +1,23 @@
+{
+  "name": "vidnest",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "VidNest — edge-hosted video sharing on Cloudflare Workers, D1 and R2.",
+  "scripts": {
+    "predev": "wrangler d1 migrations apply vidnest-db --local",
+    "dev": "wrangler dev",
+    "setup": "node scripts/setup.mjs",
+    "launch": "node scripts/setup.mjs --deploy",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply vidnest-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply vidnest-db --remote",
+    "check": "node --check src/index.js && node --check public/js/app.js && node --check public/js/auth.js && node --check public/js/auth-page.js && node --check public/js/continue-watching.js && node --check public/js/shared.js && node --check public/js/icons.js && node --check public/js/util.js && node --check public/js/home.js && node --check public/js/watch.js && node --check public/sw.js && node --check studio/base.js && node --check studio/main.js && node --check studio/admin.js && node --check studio/admin-videos.js && node --check studio/admin-settings.js && node --check studio/upload-view.js && node --check studio/upload.js && node --check scripts/setup.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
